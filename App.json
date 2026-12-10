@@ -421,5 +421,42 @@
       "reducedMotion": true,
       "visibleFocus": true
     }
+  },
+  "productDataSource": {
+    "provider": "supabase-edge-function",
+    "endpoint": "https://axednjikcambzbkxyqpp.supabase.co/functions/v1/app-get-products",
+    "method": "GET",
+    "response": {
+      "successField": "success",
+      "dataField": "data"
+    },
+    "identity": {
+      "product": "item_group_id",
+      "variant": "id"
+    },
+    "groupBy": "item_group_id",
+    "variantFields": [
+      "color",
+      "size",
+      "image_link",
+      "price",
+      "sale_price",
+      "availability"
+    ],
+    "currencyField": "currency",
+    "pages": [
+      "HomePage",
+      "ShopPage",
+      "ProductPage",
+      "SearchPage",
+      "WishlistPage",
+      "CartPage"
+    ],
+    "loadingStates": [
+      "loading",
+      "success",
+      "empty",
+      "error"
+    ]
   }
 }
