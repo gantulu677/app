@@ -458,5 +458,19 @@
       "empty",
       "error"
     ]
+  },
+  "businessModel": {
+    "type": "single-store",
+    "multiVendor": false,
+    "multiStore": false,
+    "storeIdentity": "single-brand",
+    "catalogMode": "centralized"
+  },
+  "appExperience": {
+    "type": "modern-ecommerce",
+    "designStyle": "modern-minimal",
+    "layout": "mobile-first",
+    "productPresentation": "premium",
+    "shoppingExperience": "streamlined"
   }
 }
